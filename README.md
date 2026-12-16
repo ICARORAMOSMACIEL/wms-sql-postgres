@@ -36,3 +36,13 @@ O script principal inclui consultas avançadas projetadas para responder a pergu
 1. Clone o repositório:
    ```bash
    git clone [https://github.com/ICARORAMOSMACIEL/wms-sql-postgres.git](https://github.com/ICARORAMOSMACIEL/wms-sql-postgres.git)
+---
+
+## 📂 Estrutura do repositório
+
+```text
+wms-sql-postgres/
+├── README.md
+└── sql/
+    └── script_logistica.sql
+```
